@@ -16,6 +16,63 @@
   //             color: #000;
   //       }
   // }
+  .propose__head{
+        text-align: center;
+        padding-bottom: 32px;
+        p{
+              font-weight: 400;
+              font-size: 16px;
+              line-height: 1.4;
+              color: #596E79;
+              @media (max-width: 375px) {
+                font-size: 14px;
+              }
+        }
+        .propose__head__cont{
+            display: inline-flex;
+            // justify-content: center;
+            align-items: center;
+            // @media (max-width: 320px) {
+            //     flex-direction: column;
+            // }
+
+            .propose__head__input{
+              font-size: 48px;
+              font-weight: 500;
+              line-height: 1.4;
+              color: #000;
+
+              border: none;
+              outline: none;
+              background: transparent;
+              text-align: center;
+
+              max-width: 100%;  
+              width: 100%;
+              @media (max-width: 768px) {
+                font-size: 34px;
+              }
+              @media (max-width: 500px) {
+                font-size: 28px;
+              }
+              @media (max-width: 375px) {
+                font-size: 25px;
+              }
+              
+            }
+            img{
+              width: 20px;
+              height: 20px;
+              object-fit: contain;
+              @media (max-width: 375px) {
+                width: 15px;
+              height: 15px;
+              }
+
+            }
+
+        }
+  }
   .propose__box {
     background-color: #e9f2f9;
     border-radius: 22px;

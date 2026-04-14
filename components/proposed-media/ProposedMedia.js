@@ -26,6 +26,21 @@ const ProposedMedia = () => {
           <p>Cost Proposal</p>
           <h2>Proposed Media Package</h2>
         </div> */}
+        <div className={styles.propose__head}>
+            <p>Cost Proposal</p>
+            <div className={styles.propose__head__cont}>
+              <input
+                  type="text"
+                  className={styles.propose__head__input}
+                  defaultValue="Proposed Media Package"
+              />
+              <a href="#">
+                  <Image src={edit} alt="edit" />
+              </a>
+
+            </div>
+          </div>
+          
           <div className={styles.propose__box}>
             <p>Digital Solutions</p>
 
